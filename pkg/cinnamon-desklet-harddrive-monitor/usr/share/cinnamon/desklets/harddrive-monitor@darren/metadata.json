@@ -1,0 +1,8 @@
+{
+    "uuid": "harddrive-monitor@darren",
+    "name": "Drive Monitor",
+    "description": "Monitor hard drive / SSD read and write speeds (KB/s to GB/s)",
+    "version": "1.0",
+    "author": "Darren",
+    "cinnamon-version": ["4.0", "4.2", "4.4", "4.6", "4.8", "5.0", "5.2", "5.4", "5.6", "5.8", "6.0", "6.2"]
+}
